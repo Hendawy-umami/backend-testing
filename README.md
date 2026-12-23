@@ -135,7 +135,7 @@
 </div>
 
 ```bash
-npx skills add UMAMI-E-Learning-Solutions/backend-testing -a claude-code -a cursor --copy -y
+npx skills add Hendawy-umami/backend-testing -a claude-code -a cursor --copy -y
 ```
 
 <div dir="rtl">
@@ -150,7 +150,7 @@ npx skills add UMAMI-E-Learning-Solutions/backend-testing -a claude-code -a curs
 </div>
 
 ```bash
-npx skills add UMAMI-E-Learning-Solutions/backend-testing -g -a claude-code -a cursor --copy -y
+npx skills add Hendawy-umami/backend-testing -g -a claude-code -a cursor --copy -y
 ```
 
 <div dir="rtl">
