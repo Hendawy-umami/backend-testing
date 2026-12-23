@@ -23,7 +23,11 @@ It is for back ends only and doesn't test screens. You don't need to know the ty
 
 ## How to use it
 
-Type the skill's name, then what you want tested:
+Type `/` and the first letters of its name, then pick it from the list:
+
+<img src="assets/slash-command.png" alt="Claude Code shows /backend-testing in the list of slash commands while you type" width="560">
+
+After the name, write what you want tested:
 
 | You type | What it tests |
 |---|---|
@@ -172,6 +176,7 @@ The skill is the same for every project. What is special about one project, such
 | `references/stacks.md` | Commands for each stack: .NET, ABP, Node, Python, Java, PHP and more |
 | `references/setup-and-ci.md` | Adding tests to a new project, and running them in CI |
 | `references/project-profile.md` | The template for `TESTING.md` |
+| `assets/` | The picture in this guide |
 
 You can run the scanner on its own, for the whole project or for one feature:
 
@@ -221,7 +226,11 @@ npx skills add Hendawy-umami/backend-testing -a claude-code -a cursor --copy -y
 
 ## كيف تستخدمه؟
 
-اكتب اسم الـ skill، وبعده ما تريد اختباره:
+اكتب <code dir="ltr">/</code> وأول حروف الاسم، ثم اختره من القائمة:
+
+<img src="assets/slash-command.png" alt="قائمة الأوامر في Claude Code يظهر فيها backend-testing أثناء الكتابة" width="560">
+
+وبعد الاسم اكتب ما تريد اختباره:
 
 | اكتب | ماذا يختبر |
 |---|---|
@@ -374,6 +383,7 @@ npx skills add Hendawy-umami/backend-testing -g -a claude-code -a cursor --copy 
 | `references/stacks.md` | أوامر التشغيل لكل تقنية: <span dir="ltr">.NET</span> وABP وNode وPython وJava وPHP وغيرها |
 | `references/setup-and-ci.md` | إضافة الاختبارات لمشروع جديد، وتشغيلها في CI |
 | `references/project-profile.md` | قالب ملف `TESTING.md` |
+| `assets/` | الصورة الموجودة في هذا الدليل |
 
 يمكنك تشغيل أداة الفحص وحدها، للمشروع كله أو لـ feature واحدة:
 
